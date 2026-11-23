@@ -10,6 +10,32 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-10-28-1", src: "photos/album-2026-10-28-1.jpg", date: "2026-10-28",
+    caption: "", location: "Franklin",
+    letterId: "2026-10-28" },
+  { id: "album-2026-10-28-2", src: "photos/album-2026-10-28-2.jpg", date: "2026-10-28",
+    caption: "", location: "Franklin",
+    letterId: "2026-10-28" },
+  { id: "album-2026-10-28-3", src: "photos/album-2026-10-28-3.jpg", date: "2026-10-28",
+    caption: "", location: "Franklin",
+    letterId: "2026-10-28" },
+  { id: "album-2026-10-28-4", src: "photos/album-2026-10-28-4.jpg", date: "2026-10-28",
+    caption: "", location: "Franklin",
+    letterId: "2026-10-28" },
+  { id: "album-2026-10-28-5", src: "photos/album-2026-10-28-5.jpg", date: "2026-10-28",
+    caption: "", location: "Franklin",
+    letterId: "2026-10-28" },
+  { id: "album-2026-10-28-6", src: "photos/album-2026-10-28-6.jpg", date: "2026-10-28",
+    caption: "", location: "Franklin",
+    letterId: "2026-10-28" },
+  { id: "album-2026-10-28-7", src: "photos/album-2026-10-28-7.jpg", date: "2026-10-28",
+    caption: "", location: "Franklin",
+    letterId: "2026-10-28" },
+  { id: "album-2026-10-28-8", src: "photos/album-2026-10-28-8.jpg", date: "2026-10-28",
+    caption: "", location: "Franklin",
+    letterId: "2026-10-28" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-10-21-1", src: "photos/album-2026-10-21-1.jpg", date: "2026-10-21",
     caption: "", location: "Franklin",
     letterId: "2026-10-21-hit-up-the-photos-if-u-havent" },
