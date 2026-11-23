@@ -10,6 +10,32 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-10-14-13", src: "photos/album-2026-10-14-13.jpg", date: "2026-10-14",
+    caption: "", location: "Franklin",
+    letterId: "2026-10-14-maria-was-dunked" },
+  { id: "album-2026-10-14-14", src: "photos/album-2026-10-14-14.jpg", date: "2026-10-14",
+    caption: "", location: "Franklin",
+    letterId: "2026-10-14-maria-was-dunked" },
+  { id: "album-2026-10-14-15", src: "photos/album-2026-10-14-15.jpg", date: "2026-10-14",
+    caption: "", location: "Franklin",
+    letterId: "2026-10-14-maria-was-dunked" },
+  { id: "album-2026-10-14-16", src: "photos/album-2026-10-14-16.jpg", date: "2026-10-14",
+    caption: "", location: "Franklin",
+    letterId: "2026-10-14-maria-was-dunked" },
+  { id: "album-2026-10-14-17", src: "photos/album-2026-10-14-17.jpg", date: "2026-10-14",
+    caption: "", location: "Franklin",
+    letterId: "2026-10-14-maria-was-dunked" },
+  { id: "album-2026-10-14-18", src: "photos/album-2026-10-14-18.jpg", date: "2026-10-14",
+    caption: "", location: "Franklin",
+    letterId: "2026-10-14-maria-was-dunked" },
+  { id: "album-2026-10-14-19", src: "photos/album-2026-10-14-19.jpg", date: "2026-10-14",
+    caption: "", location: "Franklin",
+    letterId: "2026-10-14-maria-was-dunked" },
+  { id: "album-2026-10-14-20", src: "photos/album-2026-10-14-20.jpg", date: "2026-10-14",
+    caption: "", location: "Franklin",
+    letterId: "2026-10-14-maria-was-dunked" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-10-14-1", src: "photos/album-2026-10-14-1.jpg", date: "2026-10-14",
     caption: "", location: "Franklin",
     letterId: "2026-10-14-maria-was-dunked" },
