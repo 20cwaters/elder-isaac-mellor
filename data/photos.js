@@ -10,6 +10,22 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-11-12-1", src: "photos/album-2026-11-12-1.jpg", date: "2026-11-12",
+    caption: "", location: "Franklin",
+    letterId: "" },
+  { id: "album-2026-11-12-2", src: "photos/album-2026-11-12-2.jpg", date: "2026-11-12",
+    caption: "", location: "Franklin",
+    letterId: "" },
+  { id: "album-2026-11-12-video-1", video: "5bee39a118f38f877fe2c05aba9e81ab", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/5bee39a118f38f877fe2c05aba9e81ab/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/5bee39a118f38f877fe2c05aba9e81ab/iframe", date: "2026-11-12",
+    caption: "", location: "Franklin",
+    letterId: "" },
+  { id: "album-2026-11-12-video-2", video: "7b00239f60d7325521162c119d165f37", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/7b00239f60d7325521162c119d165f37/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/7b00239f60d7325521162c119d165f37/iframe", date: "2026-11-12",
+    caption: "", location: "Franklin",
+    letterId: "" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-11-11-1", src: "photos/album-2026-11-11-1.jpg", date: "2026-11-11",
     caption: "", location: "Franklin",
     letterId: "2026-11-11" },
