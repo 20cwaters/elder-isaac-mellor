@@ -7,4 +7,43 @@
    placeholder tile instead of a broken image.
    ============================================================ */
 
-window.PHOTOS = [];
+window.PHOTOS = [
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-08-11-1", src: "photos/album-2026-08-11-1.jpg", date: "2026-08-11",
+    caption: "", location: "Provo MTC",
+    letterId: "2026-08-11-weekly-email-gang" },
+  { id: "album-2026-08-11-2", src: "photos/album-2026-08-11-2.jpg", date: "2026-08-11",
+    caption: "", location: "Provo MTC",
+    letterId: "2026-08-11-weekly-email-gang" },
+  { id: "album-2026-08-11-3", src: "photos/album-2026-08-11-3.jpg", date: "2026-08-11",
+    caption: "", location: "Provo MTC",
+    letterId: "2026-08-11-weekly-email-gang" },
+  { id: "album-2026-08-11-4", src: "photos/album-2026-08-11-4.jpg", date: "2026-08-11",
+    caption: "", location: "Provo MTC",
+    letterId: "2026-08-11-weekly-email-gang" },
+  { id: "album-2026-08-11-5", src: "photos/album-2026-08-11-5.jpg", date: "2026-08-11",
+    caption: "", location: "Provo MTC",
+    letterId: "2026-08-11-weekly-email-gang" },
+  { id: "album-2026-08-11-6", src: "photos/album-2026-08-11-6.jpg", date: "2026-08-11",
+    caption: "", location: "Provo MTC",
+    letterId: "2026-08-11-weekly-email-gang" },
+  { id: "album-2026-08-11-7", src: "photos/album-2026-08-11-7.jpg", date: "2026-08-11",
+    caption: "", location: "Provo MTC",
+    letterId: "2026-08-11-weekly-email-gang" },
+  { id: "album-2026-08-11-8", src: "photos/album-2026-08-11-8.jpg", date: "2026-08-11",
+    caption: "", location: "Provo MTC",
+    letterId: "2026-08-11-weekly-email-gang" },
+  { id: "album-2026-08-11-9", src: "photos/album-2026-08-11-9.jpg", date: "2026-08-11",
+    caption: "", location: "Provo MTC",
+    letterId: "2026-08-11-weekly-email-gang" },
+  { id: "album-2026-08-11-10", src: "photos/album-2026-08-11-10.jpg", date: "2026-08-11",
+    caption: "", location: "Provo MTC",
+    letterId: "2026-08-11-weekly-email-gang" },
+  { id: "album-2026-08-11-11", src: "photos/album-2026-08-11-11.jpg", date: "2026-08-11",
+    caption: "", location: "Provo MTC",
+    letterId: "2026-08-11-weekly-email-gang" },
+  { id: "album-2026-08-11-12", src: "photos/album-2026-08-11-12.jpg", date: "2026-08-11",
+    caption: "", location: "Provo MTC",
+    letterId: "2026-08-11-weekly-email-gang" },
+];
