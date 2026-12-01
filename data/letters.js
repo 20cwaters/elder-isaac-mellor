@@ -5,6 +5,35 @@
 
 window.LETTERS = [
   {
+    id: "2026-11-30",
+    title: "Frankmas☃️🎅",
+    date: "2026-11-30",
+    location: "Franklin",
+    week: 18,
+    albumUrl: "https://photos.app.goo.gl/sHYBfUJQ3ibYnpaY6",
+    body: [
+      { type: "p", text: "Join up the photos gang" },
+      { type: "p", text: "What's good fam? miss yall lots as useawal. I hope everyone had a happy Thanksgiving. our thanksgiving was chill low key." },
+      { type: "p", text: "This week was SLOW all our friends out of town. and Jasmine, our date, was sick and couldn't come to church so we pulled no one to church. so sad, low key demoralizing, be we provell. satin always trying to kick you back down right before you get up ig cuz he had an amazing lesson with my GOAT maggie today." },
+      { type: "p", text: "While Maggie was gone to her fams for thanksgiving and the doctors, she got a new heart doctor. but she told this new doctor about how we visit her and she was like i love em obviously. and he was like, you know they keep coming by because they want you to join their church. and she said ya i know that. and he asked her if she was gonna join, and maggie said idk yet. and her goat doctor said i think you do know and walked out the room. so maggie been pondering it even more, and she is going to get baptized on the 13th of December, or bapcember, #fanksmasmirical." },
+      { type: "p", text: "we low key up fr fr if you get what im saying me and casp are sure the only reason we still here is to put maggie in the water. and I'm so excited for her!!!" },
+      { type: "p", text: "Spiritual thought" },
+      { type: "scripture", ref: "2 Nephi 31:5–7", text: "5 And now, if the Lamb of God, he being holy, should have need to be baptized by water, to fulfil all righteousness, O then, how much more need have we, being unholy, to be baptized, yea, even by water!\n\n6 And now, I would ask of you, my beloved brethren, wherein the Lamb of God did fulfil all righteousness in being baptized by water?\n\n7 Know ye not that he was holy? But notwithstanding he being holy, he showeth unto the children of men that, according to the flesh he humbleth himself before the Father, and witnesseth unto the Father that he would be obedient unto him in keeping his commandments." },
+      { type: "p", text: "I mean absolute bars by nephi. or mission president shared this whole chapter with us last night. and the main point was that getting people baptized is always the will of the father. Hence its so important being the first covenant made for eternal salvation. but these verses explain why jesus was baptized and its to be the perfect example. to teach us to be humble, obedient, and follow him. and without a covenant relationship you miss out on blessing and a closer connection with your heavenly father. But ya low key just been on my mind and i love to teach and talk about baptism." },
+      { type: "p", text: "Been real see yall next week but yall gonna catch me tuesday cuz zone conference is on monday." },
+      { type: "p", text: "love yall miss yall all that good stuff" },
+      { type: "p", text: "BigMoneyBigTricks" }
+    ],
+    spiritualThought: {
+      title: "To be humble, obedient, and follow him",
+      intro: "",
+      scriptureRef: "2 Nephi 31:5–7",
+      scripture: "5 And now, if the Lamb of God, he being holy, should have need to be baptized by water, to fulfil all righteousness, O then, how much more need have we, being unholy, to be baptized, yea, even by water!\n\n6 And now, I would ask of you, my beloved brethren, wherein the Lamb of God did fulfil all righteousness in being baptized by water?\n\n7 Know ye not that he was holy? But notwithstanding he being holy, he showeth unto the children of men that, according to the flesh he humbleth himself before the Father, and witnesseth unto the Father that he would be obedient unto him in keeping his commandments."
+    },
+    tagalog: [],
+    photos: []
+  },
+  {
     id: "2026-11-11",
     title: "Put Your Hands Up and Praise Him!!!",
     date: "2026-11-11",
