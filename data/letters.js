@@ -5,6 +5,35 @@
 
 window.LETTERS = [
   {
+    id: "2026-12-08",
+    title: "❄️☃️",
+    date: "2026-12-08",
+    location: "Franklin",
+    week: 19,
+    albumUrl: "https://photos.app.goo.gl/sHYBfUJQ3ibYnpaY6",
+    body: [
+      { type: "p", text: "Yoooo fam join the photos" },
+      { type: "p", text: "What up! I hope everyone had a fantastic week, we had a great one!!" },
+      { type: "p", text: "We are going to baptize Maggie this week so get ready for that on Sunday!! We are so excited but a little health scare this week and we had to call the ambulance, but she got all worked on and is doing better now!" },
+      { type: "p", text: "Franklin is so up!!! We got like 2 of the coolest media referrals I've ever got on my mission and we put them both on date first contact so they are getting baptized in 3 weeks. super excited about that. and one of them (Sarah) asked us if she could be baptized again because she really wanted to but she didn't know if it was a possibility. Mind you she asked that before we brought up baptism. literally so elect and prepared. our friend austin came to church and loved it so thats great he is him. and we also found one of the most elect person i've ever met and she is going to be baptized in 3 weeks too! Her name is Leilei and she is just so prepared and has been looking for a church to get baptized in. splashhhh" },
+      { type: "p", text: "We had zone conference. It was so fun to see most of the dogs. It was a good time, always good to see the gang." },
+      { type: "p", text: "next week is transfers and im hyped, pretty sad casp is leavin though but I def think its time for a new area. but i guess we will see might just have to do 4 in frank. wouldn't be the worst thing." },
+      { type: "p", text: "spiritual thought." },
+      { type: "scripture", ref: "2 Nephi 31:19–20", text: "19 And now, my beloved brethren, after ye have gotten into this strait and narrow path, I would ask if all is done? Behold, I say unto you, Nay; for ye have not come thus far save it were by the word of Christ with unshaken faith in him, relying wholly upon the merits of him who is mighty to save.\n\n20 Wherefore, ye must press forward with a steadfastness in Christ, having a perfect brightness of hope, and a love of God and of all men. Wherefore, if ye shall press forward, feasting upon the word of Christ, and endure to the end, behold, thus saith the Father: Ye shall have eternal life." },
+      { type: "p", text: "I love this chapter, and recently I've really loved these two verses in particular. Nephi is all like so after you follow jesus and get baptized is the work over? then he likes ofc its not its just the first step. first step in an endless cycle because after baptism you MUST stretch your faith and study the word and repent and then renew your baptismal covenant every week, and then start over and over and over. The path to follow Jesus is straight and narrow so we must be diligent in staying on the path by living the doctrine of Christ!" },
+      { type: "p", text: "ight love yall miss yall" },
+      { type: "p", text: "BigMoneyBigTricks" }
+    ],
+    spiritualThought: {
+      title: "Diligent in staying on the path",
+      intro: "",
+      scriptureRef: "2 Nephi 31:19–20",
+      scripture: "19 And now, my beloved brethren, after ye have gotten into this strait and narrow path, I would ask if all is done? Behold, I say unto you, Nay; for ye have not come thus far save it were by the word of Christ with unshaken faith in him, relying wholly upon the merits of him who is mighty to save.\n\n20 Wherefore, ye must press forward with a steadfastness in Christ, having a perfect brightness of hope, and a love of God and of all men. Wherefore, if ye shall press forward, feasting upon the word of Christ, and endure to the end, behold, thus saith the Father: Ye shall have eternal life."
+    },
+    tagalog: [],
+    photos: []
+  },
+  {
     id: "2026-11-30",
     title: "Frankmas☃️🎅",
     date: "2026-11-30",
