@@ -5,6 +5,32 @@
 
 window.LETTERS = [
   {
+    id: "2026-12-14",
+    title: "Last week in frank",
+    date: "2026-12-14",
+    location: "Franklin",
+    week: 20,
+    albumUrl: "https://photos.app.goo.gl/sHYBfUJQ3ibYnpaY6",
+    body: [
+      { type: "p", text: "Yo whats up gang. Low key gonna keep it short cuz im packing for transfers!!" },
+      { type: "p", text: "Not sure where im going for sure yet but the APs told me im leaving finally!! Sad to leave frank, I'm gonna miss all my dogs here but it's gonna be nice to see some else!" },
+      { type: "p", text: "Spiritual thought" },
+      { type: "p", text: "We low key walked to this worst part of town and the spirt told me and casp to like stop and turn around and we both felt like we should so we did and a little bit later we saw ambulances and police cars going up the street that we needed to turn around on so the spirit looking out for me fs! Very grateful for the gift of the holy ghost." },
+      { type: "p", text: "Had to say bye to my boy dwight gonna miss him." },
+      { type: "p", text: "Casp is going home super sad. Gonna miss him very much because he will be great back in Utah! He is him. I'm very grateful for all the time I spent with him!" },
+      { type: "p", text: "Love yall!" },
+      { type: "p", text: "BigMoneyBigTricks" }
+    ],
+    spiritualThought: {
+      title: "The spirit looking out for me",
+      intro: "",
+      scriptureRef: "",
+      scripture: "We low key walked to this worst part of town and the spirt told me and casp to like stop and turn around and we both felt like we should so we did and a little bit later we saw ambulances and police cars going up the street that we needed to turn around on so the spirit looking out for me fs! Very grateful for the gift of the holy ghost."
+    },
+    tagalog: [],
+    photos: ["2026-12-14-1", "2026-12-14-2", "2026-12-14-3"]
+  },
+  {
     id: "2026-12-08",
     title: "❄️☃️",
     date: "2026-12-08",
