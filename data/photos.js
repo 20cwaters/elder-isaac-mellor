@@ -10,6 +10,17 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-12-22) ----
+  { id: "album-2026-12-14-1", src: "photos/album-2026-12-14-1.jpg", date: "2026-12-14",
+    caption: "", location: "Franklin",
+    letterId: "2026-12-14" },
+  { id: "album-2026-12-14-2", src: "photos/album-2026-12-14-2.jpg", date: "2026-12-14",
+    caption: "", location: "Franklin",
+    letterId: "2026-12-14" },
+  { id: "album-2026-12-14-3", src: "photos/album-2026-12-14-3.jpg", date: "2026-12-14",
+    caption: "", location: "Franklin",
+    letterId: "2026-12-14" },
+
+  // ---- From his Google Photos album (found 2026-12-22) ----
   { id: "album-2026-12-08-9", src: "photos/album-2026-12-08-9.jpg", date: "2026-12-08",
     caption: "", location: "Franklin",
     letterId: "2026-12-08" },
