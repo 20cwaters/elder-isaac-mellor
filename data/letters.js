@@ -5,6 +5,35 @@
 
 window.LETTERS = [
   {
+    id: "2026-12-21",
+    title: "Christmas in Rado🌪",
+    date: "2026-12-21",
+    location: "Eldorado",
+    week: 21,
+    albumUrl: "https://photos.app.goo.gl/sHYBfUJQ3ibYnpaY6",
+    body: [
+      { type: "p", text: "Yoooo what a good fam." },
+      { type: "p", text: "Christmas time!! and Christmas transfer news came and now I'm in my new area!" },
+      { type: "p", text: "I now reside in Eldorado , Illinois. its boonies boonies. kinda crazy but it's gonna be chill. We are serving in the only branch in the mission that's not a Spanish branch. It's also the biggest area in the mission that isn't a Spanish area. kinda crazy but it's fun." },
+      { type: "p", text: "I'm training an absolute dog. His name is Elder Davis and he is HIM. I'm hyped to have a step son but he was trained so well by my older man Elder Muass that I'm not helping him with much! He is so fun though." },
+      { type: "p", text: "I'm also a district leader this transfer kinda chill, my district is small but it's hype. They are fun!" },
+      { type: "p", text: "We got a bappy this Sunday with my dog micheal. he is so him and he is so hyped for his baptism! It's gonna be so fun! Rado is so blessed and soooo different from Franklin. low key like the exact opposite from franklin. so def a switch but its good." },
+      { type: "p", text: "I had to say goodbye to casper unfortunately but he is home and happily going on dates and telling me about them🤣 but after he left I got to spend a couple days in Nashville with parry and marker and it was sooooo fun. Low key the best time ive had on my mission. I love those guys. The trio is much missed. I hope I get to serve them soon!!!!" },
+      { type: "p", text: "spiritual thought" },
+      { type: "p", text: "I've watched the first presidency Christmas devotional again recently and my favorite talk on there is from Elder Ulisses Soares. The talk is titled Making Jesus Christ the Center of Our Christmas Traditions. He shares a story about his nephew that wasn't a member and how at family Christmas party they would act out luke 2. And that was the seed that made his nephew get baptized all those years later! It may not be someone's time to join the church right now, but we can always help people feel the spirit and the love Jesus has for them." },
+      { type: "p", text: "Love yall miss yall" },
+      { type: "p", text: "Big Money Big Tricks" }
+    ],
+    spiritualThought: {
+      title: "Help people feel the spirit and the love Jesus has for them",
+      intro: "",
+      scriptureRef: "",
+      scripture: "I've watched the first presidency Christmas devotional again recently and my favorite talk on there is from Elder Ulisses Soares. The talk is titled Making Jesus Christ the Center of Our Christmas Traditions. He shares a story about his nephew that wasn't a member and how at family Christmas party they would act out luke 2. And that was the seed that made his nephew get baptized all those years later! It may not be someone's time to join the church right now, but we can always help people feel the spirit and the love Jesus has for them."
+    },
+    tagalog: [],
+    photos: []
+  },
+  {
     id: "2026-12-14",
     title: "Last week in frank",
     date: "2026-12-14",

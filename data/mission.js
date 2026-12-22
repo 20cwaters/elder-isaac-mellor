@@ -102,11 +102,23 @@ window.MISSION = {
       region: "Franklin, Tennessee, USA",
       type: "area",
       start: "2026-08-19",
-      end: null,
+      end: "2026-12-21",
       lat: 35.92506,
       lng: -86.86889,
       companion: "Elder Casper",
       note: "Franklin 4th Ward · Trained by Elder Olivera until the September 30 transfer",
+      current: false
+    },
+    {
+      name: "Eldorado",
+      region: "Eldorado, Illinois, USA",
+      type: "area",
+      start: "2026-12-21",
+      end: null,
+      lat: null,
+      lng: null,
+      companion: "Elder Davis",
+      note: "Training Elder Davis · District leader",
       current: true
     }
   ]
